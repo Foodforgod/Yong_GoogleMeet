@@ -18,12 +18,14 @@ A complete, peer-to-peer (P2P) browser video conferencing platform built with **
 ---
 
 ## Key Features
+<img width="1917" height="1081" alt="image" src="https://github.com/user-attachments/assets/99b0801e-ac75-4bd1-bb08-5b8502666290" />
 
 ### Home & Meeting Launcher (`index.php`)
 * **Instant & Scheduled Rooms:** Generate unique `xxx-xxxx-xxx` meeting codes for later or launch an instant meeting in one click.
 * **Smart Join Bar:** Automatically formats typed codes into `xxx-xxxx-xxx` and parses full pasted meeting URLs.
 * **Persistent Profile:** Saves custom display names in browser `LocalStorage` (`meet_display_name`, defaulting to `Google User`).
 * **Interactive Carousel:** Auto-rotating feature showcase with hover-pause, navigation arrows, and dot indicators.
+<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/41ccc80f-a6d2-4730-843f-b6288a61ab6e" />
 
 ### Pre-Join Lobby (`room.php`)
 * **Hardware Check:** Live local camera preview with instant microphone and camera toggles prior to joining.
@@ -35,6 +37,7 @@ A complete, peer-to-peer (P2P) browser video conferencing platform built with **
 * **Screen Sharing:** Real-time display/window/tab capture (`getDisplayMedia()`) with hot-swapped video tracks (`RTCRtpSender.replaceTrack`) and automatic webcam restoration.
 * **Live Captions & Recording:** Browser-native speech-to-text captions (`SpeechRecognition`) synced across peers, plus local WebM recording (`MediaRecorder`) with automatic file download.
 * **In-Call Collaboration:** Animated floating emoji reactions, hand raising, searchable participant list, meeting info drawer, and real-time group chat with unread message counters.
+<img width="1070" height="530" alt="image" src="https://github.com/user-attachments/assets/8a068ad1-c4de-407f-a6f0-88e75bbd393f" />
 
 ### Device Settings & Post-Meeting Flow
 * **Hot-Swappable Devices (`assets/js/settings.js`):** Switch microphones, speakers, and cameras mid-call with live audio input metering and a 440Hz speaker test tone.
