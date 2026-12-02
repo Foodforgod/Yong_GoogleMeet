@@ -1,0 +1,29 @@
+{
+    "code": "mag-px3r-2aw",
+    "createdAt": 1796176044,
+    "participants": [],
+    "signals": [],
+    "events": [
+        {
+            "id": "evt_1796176060.0167_97ccdd",
+            "type": "user_joined",
+            "senderId": "p_ydi4i4xj",
+            "senderName": "Google User",
+            "payload": {
+                "participantId": "p_ydi4i4xj",
+                "name": "Google User"
+            },
+            "timestamp": 1796176060
+        },
+        {
+            "id": "evt_1796176119.1207_11777c",
+            "type": "user_left",
+            "senderId": "p_ydi4i4xj",
+            "senderName": "Google User",
+            "payload": {
+                "participantId": "p_ydi4i4xj"
+            },
+            "timestamp": 1796176119
+        }
+    ]
+}

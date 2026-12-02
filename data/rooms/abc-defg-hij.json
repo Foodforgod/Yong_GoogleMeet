@@ -1,0 +1,35 @@
+{
+  "code": "abc-defg-hij",
+  "createdAt": 1733101920,
+  "participants": {
+    "p_9f8a7b6c": {
+      "id": "p_9f8a7b6c",
+      "name": "Google User",
+      "audioEnabled": true,
+      "videoEnabled": true,
+      "screenSharing": false,
+      "handRaised": false,
+      "lastSeen": 1733101945
+    }
+  },
+  "signals": {
+    "p_9f8a7b6c": [
+      {
+        "from": "p_1a2b3c4d",
+        "type": "offer",
+        "payload": { "type": "offer", "sdp": "..." },
+        "timestamp": 1733101944
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "evt_1733101944_8821",
+      "type": "chat",
+      "senderId": "p_1a2b3c4d",
+      "senderName": "Alex",
+      "payload": { "text": "Hello everyone!" },
+      "timestamp": 1733101944
+    }
+  ]
+}
